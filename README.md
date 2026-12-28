@@ -1,6 +1,6 @@
 # Wow! Eats MCP Server
 
-Order from Wow! Eats, the ordering app of Wow! Momo Foods (the company behind Wow! Momo), in your AI assistant: momos, Indo-Chinese and Asian, fried and grilled chicken, burgers, kulfi and desserts from **Wow! Momo, Wow! China, Wow! Chicken, Wow! Kulfi and Drip! Burgers**. Breakfast, lunch, evening snacks, dinner or a late-night craving: some outlets open from 8 am and some round the clock (hours vary by outlet, brand and order type).
+The Wow! Eats MCP server connects your AI assistant to Wow! Eats, the food-ordering app of Wow! Momo Foods. Add it as a connector in Claude, ChatGPT, Gemini or any other assistant that supports MCP, sign in with your mobile number, and order from **Wow! Momo, Wow! China, Wow! Chicken, Wow! Kulfi and Drip! Burgers** just by chatting: find outlets near you, browse menus, build your cart, pay by UPI and track your order.
 
 **Connector URL:** `https://app.wewowtech.com/mcp`
 

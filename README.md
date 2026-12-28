@@ -1,6 +1,6 @@
 # Wow! Eats MCP Server
 
-The Wow! Eats MCP server connects your AI assistant to Wow! Eats, the food-ordering app of Wow! Momo Foods. Add it as a connector in Claude, ChatGPT, Gemini or any other assistant that supports MCP, sign in with your mobile number, and order from **Wow! Momo, Wow! China, Wow! Chicken, Wow! Kulfi and Drip! Burgers** just by chatting: find outlets near you, browse menus, build your cart, pay by UPI and track your order.
+The Wow! Eats (WowEats) MCP server connects your AI assistant to Wow! Eats, the food-ordering app of Wow! Momo Foods. Add it as a connector in Claude, ChatGPT, Gemini or any other assistant that supports MCP, sign in with your mobile number, and order from **Wow! Momo, Wow! China, Wow! Chicken, Wow! Kulfi and Drip! Burgers** just by chatting: find outlets near you, browse menus, build your cart, pay by UPI and track your order.
 
 **Connector URL:** `https://app.wewowtech.com/mcp`
 

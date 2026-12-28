@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.co.woweats/woweats",
+  "title": "Wow! Eats",
+  "description": "Order from Wow! Momo, Wow! China, Wow! Chicken, Wow! Kulfi and Drip! Burgers in your AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/Wow-Momo-Foods-Private-Limited/woweats-mcp-server",
+  "repository": {
+    "url": "https://github.com/Wow-Momo-Foods-Private-Limited/woweats-mcp-server",
+    "source": "github",
+    "id": "1515275105"
+  },
+  "icons": [
+    {
+      "src": "https://app.wewowtech.com/oauth/login/assets/woweats-logo.jpg",
+      "mimeType": "image/jpeg",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.wewowtech.com/mcp"
+    }
+  ]
+}

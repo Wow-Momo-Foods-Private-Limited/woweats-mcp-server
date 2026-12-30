@@ -438,7 +438,7 @@ Find the place → Flat or house number → Read it back → Saved
 
 ## Developers
 
-Building apps or services on top of the Wow! Eats MCP server isn't offered right now (see [Disclaimer](#disclaimer)). To discuss an integration, email developers@wowmomo.com.
+You can try ideas on your own computer today: an MCP client running locally signs in through `http://localhost` (see [Supported applications](#supported-applications)) with your own Wow! Eats account. Orders placed this way are real orders. To release an app or service that other people use, it has to be approved and enabled by our team first: email developers@wowmomo.com and tell us what you're building.
 
 ## Support and policies
 
@@ -451,7 +451,7 @@ Building apps or services on top of the Wow! Eats MCP server isn't offered right
 
 ## Disclaimer
 
-- The connector is for personal use with your own Wow! Eats account. Building apps or services on top of the Wow! Eats MCP server isn't allowed right now; to discuss an integration, email developers@wowmomo.com and tell us what you're building.
+- The connector is for personal use with your own Wow! Eats account. You can try ideas on your own computer with your own account today. To release an app or service that other people use, it has to be approved and enabled by our team first: email developers@wowmomo.com and tell us what you're building.
 - AI assistants can make mistakes. Check the items, amount and delivery address before you confirm an order or a payment. Your order confirmation and the Wow! Eats app are the record of what you ordered and paid.
 - Menus, prices, offers, availability and delivery times come from Wow! Eats when you ask, and can change before you order.
 - Your conversation is handled by the AI application you use, under its own terms and privacy policy. Wow! Eats receives only the requests the assistant makes on your behalf.
